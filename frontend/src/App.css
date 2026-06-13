@@ -1,0 +1,6 @@
+/* App.css — Component-level overrides and App-specific styles */
+/* All design system tokens are in index.css */
+
+#root {
+  min-height: 100vh;
+}

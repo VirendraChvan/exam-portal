@@ -1,0 +1,9 @@
+# Environments
+.env
+.env.*
+!.env.example
+
+# Sheet files
+*.xlsx
+*.csv
+*.ods
